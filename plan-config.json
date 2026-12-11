@@ -62,6 +62,7 @@
     "MYDETAILS": false,
     "EXPORT": false,
     "SETTINGS": false,
-    "GUIDE": false
+    "SALARY_LATE_ALERT": true,
+    "GUIDE": false,
   }
 }
